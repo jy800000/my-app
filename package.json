@@ -1,0 +1,9 @@
+{
+  "name": "my-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js app for verifying GitHub SSH clone & run",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
